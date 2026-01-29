@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-passwordstrengtheval-dev-d3aef-authRole",
+      "UnauthRoleArn": "arn:aws:iam::491085392297:role/amplify-passwordstrengtheval-dev-d3aef-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::491085392297:role/amplify-passwordstrengtheval-dev-d3aef-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-passwordstrengtheval-dev-d3aef-deployment",
+      "UnauthRoleName": "amplify-passwordstrengtheval-dev-d3aef-unauthRole",
+      "StackName": "amplify-passwordstrengtheval-dev-d3aef",
+      "StackId": "arn:aws:cloudformation:us-east-1:491085392297:stack/amplify-passwordstrengtheval-dev-d3aef/7eb2d640-f14d-11ef-a3b0-0ec865084455",
+      "AmplifyAppId": "d10x3a1m4d3kpn"
+    },
+    "categories": {
+      "function": {
+        "passwordstrengtheval8b9ac91e": {
+          "deploymentBucketName": "amplify-passwordstrengtheval-dev-d3aef-deployment",
+          "s3Key": "amplify-builds/passwordstrengtheval8b9ac91e-6e5448444455434e724d-build.zip"
+        }
+      }
+    }
+  }
+}

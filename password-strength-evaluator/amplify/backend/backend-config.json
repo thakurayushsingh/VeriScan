@@ -1,0 +1,27 @@
+{
+  "function": {
+    "passwordstrengtheval8b9ac91e": {
+      "build": true,
+      "providerPlugin": "awscloudformation",
+      "service": "Lambda"
+    }
+  },
+  "parameters": {
+    "AMPLIFY_function_passwordstrengtheval8b9ac91e_deploymentBucketName": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "passwordstrengtheval8b9ac91e"
+        }
+      ]
+    },
+    "AMPLIFY_function_passwordstrengtheval8b9ac91e_s3Key": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "passwordstrengtheval8b9ac91e"
+        }
+      ]
+    }
+  }
+}

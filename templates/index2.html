@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Evaluator</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        input { margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Password Strength Evaluator</h1>
+    <input type="password" id="password" placeholder="Enter your password">
+    <button onclick="checkPassword()">Check Strength</button>
+    <div id="result"></div>
+
+    <script>
+        async function checkPassword() {
+            const password = document.getElementById('password').value;
+            const response = await fetch('YOUR_API_ENDPOINT', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ password }),
+            });
+            const result = await response.json();
+            document.getElementById('result').innerText = result.message;
+        }
+    </script>
+</body>
+</html>
